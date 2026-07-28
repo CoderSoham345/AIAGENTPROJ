@@ -1,11 +1,30 @@
-<div align="center">
+# Portfolio AI Agent
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An AI Portfolio Assistant built using the OpenAI Agents SDK and FastAPI.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- AI Chat Assistant
+- Tool Calling
+- Resume Assistant
+- Project Information
+- Skills Information
+- FastAPI Backend
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- Python
+- OpenAI Agents SDK
+- FastAPI
+- Uvicorn
+
+## Run Locally
+
+```bash
+python -m pip install -r requirements.txt
+python -m uvicorn api:app --reload
+```
+
+Open:
+
+http://127.0.0.1:8000/docs

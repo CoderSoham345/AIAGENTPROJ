@@ -1,0 +1,14 @@
+My name is Soham Gonbhare.
+
+I am an Electronics and Computer Science Engineering student.
+
+I enjoy building AI applications.
+
+I am passionate about Artificial Intelligence,
+Machine Learning,
+Python,
+React,
+FastAPI,
+OpenAI Agents SDK.
+
+I love creating real-world AI products.

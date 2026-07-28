@@ -1,0 +1,49 @@
+RailGuard AI
+----------------
+
+AI-powered railway safety inspection assistant.
+
+Features
+
+• Detect hazards
+• Generate inspection reports
+• Risk assessment
+• AI recommendations
+
+----------------
+
+BrandGuard AI
+
+AI-powered Brand Compliance Validator.
+
+Features
+
+• Upload PDF
+
+• Upload Images
+
+• AI analyses branding
+
+• Compliance Score
+
+• Recommendations
+
+----------------
+
+Weather App
+
+Professional weather forecasting application.
+
+Features
+
+• Current Weather
+
+• Hourly Forecast
+
+• Weekly Forecast
+
+• AQI
+
+• Google Maps
+
+• Search City

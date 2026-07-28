@@ -1,0 +1,23 @@
+Name : Soham Gonbhare
+
+Education
+
+B.E Electronics and Computer Science Engineering
+
+Skills
+
+Python
+
+React
+
+OpenAI
+
+FastAPI
+
+Projects
+
+RailGuard AI
+
+BrandGuard AI
+
+Weather App

@@ -1,0 +1,29 @@
+Python
+
+OpenAI Agents SDK
+
+FastAPI
+
+React
+
+Next.js
+
+HTML
+
+CSS
+
+JavaScript
+
+Node.js
+
+Git
+
+GitHub
+
+Supabase
+
+Tailwind CSS
+
+Machine Learning
+
+Artificial Intelligence

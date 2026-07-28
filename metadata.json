@@ -1,0 +1,8 @@
+{
+  "name": "Portfolio AI Agent",
+  "description": "AI Portfolio Assistant for Soham Gonbhare powered by Gemini",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
