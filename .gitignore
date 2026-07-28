@@ -1,3 +1,9 @@
+# Dependencies & Builds
+node_modules/
+dist/
+.vercel/
+.next/
+
 # Python
 __pycache__/
 *.pyc
@@ -6,9 +12,8 @@ venv/
 
 # Environment variables
 .env
+.env.local
 
-# VS Code
+# VS Code & OS
 .vscode/
-
-# macOS
 .DS_Store
